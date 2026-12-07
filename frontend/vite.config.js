@@ -10,3 +10,4 @@ export default defineConfig({
     }
   }
 });
+//deploy github pages
