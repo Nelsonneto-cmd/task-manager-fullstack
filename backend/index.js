@@ -1,5 +1,5 @@
 import  "dotenv/config";
-import express from "express";
+import express from "express"
 import cors from "cors";
 import pool, { initDatabase } from "./src/db.js";
 import tasksRouter from "./src/routes/task.js";
